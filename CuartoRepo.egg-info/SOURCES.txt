@@ -1,0 +1,7 @@
+README.md
+setup.py
+CuartoRepo.egg-info/PKG-INFO
+CuartoRepo.egg-info/SOURCES.txt
+CuartoRepo.egg-info/dependency_links.txt
+CuartoRepo.egg-info/top_level.txt
+cuartorepo/__init__.py
